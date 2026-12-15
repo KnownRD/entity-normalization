@@ -24,7 +24,7 @@ temp/
 
 # Generated results and large data
 data/
-
+results/
 
 # OS
 .DS_Store
